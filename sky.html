@@ -1,0 +1,43 @@
+<html>
+    <head>
+        <title>sky and moon at night time</title>
+          <link href="./css/style.css"type="text/css" rel="stylesheet">
+          <style>
+            body{
+                margin:0;
+                height:180px;
+                background-color:black;
+                overflow:hidden;
+            }
+            .moon
+            {
+                position:absolute;
+                top:80px;
+                left:70%;
+                width:120px;
+                height:120px;
+                background-color: white;
+                border-radius: 50%;
+                box-shadow: 0 0 40px 15px rgb(240, 237, 237);
+                animation-name: shadow-ani;
+                animation-duration: 5s;
+                animation-timing-function: ease-in-out;
+                animation-iteration-count: infinite;
+                animation-direction: alternate;
+            }
+            @keyframes shadow-ani {
+                from{box-shadow:  0 0 15px 9px rgb(134, 134, 134);}
+                to{box-shadow: 0 0 60px 25px rgb(136, 135, 135)}
+            }
+          </style>
+    </head>
+    <body>
+         <div class="moon"></div>
+
+
+         <div class="star" id="s1"></div>
+         <div class="star" id="s2"></div>
+         <div class="star" id="s3"></div>
+         <div class="star" id="s4"></div>
+    </body>
+</html>
